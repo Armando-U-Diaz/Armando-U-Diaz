@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./banner.jpeg" alt="Banner de perfil" width="100%" />
-</p>
-
-<p align="center">
   <img src="./banner.svg" alt="Perfil de Armando Uriel Díaz" width="100%" />
 </p>
 
