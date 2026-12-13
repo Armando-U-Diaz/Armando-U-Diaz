@@ -1,16 +1,30 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.png" alt="Banner de perfil" width="100%" />
+</p>
 
-<!--
-**Armando-U-Diaz/Armando-U-Diaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hola, soy <TU_NOMBRE> 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=C6FF33&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%2F%2F+Software+Engineer;Creative+Coding+%26+Open+Source;Construyendo+productos+digitales" alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://linkedin.com/in/TU_USUARIO" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=C6FF33" alt="LinkedIn" />
+  </a>
+  <a href="https://tu-portafolio.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio-7D39EB?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portafolio" />
+  </a>
+  <a href="mailto:tu-correo@ejemplo.com">
+    <img src="https://img.shields.io/badge/Contacto-000000?style=for-the-badge&logo=gmail&logoColor=7D39EB" alt="Email" />
+  </a>
+</p>
+
+---
+
+### `>_` Sobre mí
+
+```yaml
+ubicacion: "México 🇲🇽"
+enfoque: "Desarrollo Web, Arquitecturas Escalables & UI/UX"
+estado: "Abierto a colaborar en proyectos innovadores"
