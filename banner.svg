@@ -5,20 +5,17 @@
     </pattern>
   </defs>
 
-  
   <rect width="900" height="440" fill="#000000" rx="12" />
   <rect width="900" height="440" fill="url(#cyber-grid)" rx="12" />
   <rect x="1" y="1" width="898" height="438" fill="none" stroke="#7D39EB" stroke-width="1.5" rx="11" />
 
-  
   <line x1="0" y1="42" x2="900" y2="42" stroke="#27272A" stroke-width="1" />
   <circle cx="24" cy="21" r="5" fill="#7D39EB" />
   <circle cx="42" cy="21" r="5" fill="#C6FF33" />
   <circle cx="60" cy="21" r="5" fill="#FFFFFF" fill-opacity="0.4" />
-  <text x="82" y="25" fill="#A1A1AA" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, monospace" font-size="12">~/armando-diaz/perfil.sh — bash</text>
-  <text x="872" y="25" text-anchor="end" fill="#C6FF33" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="11">[STATUS: ONLINE]</text>
+  <text x="82" y="25" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">~/armando-diaz/perfil.sh — bash</text>
+  <text x="872" y="25" text-anchor="end" fill="#C6FF33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">[STATUS: ONLINE]</text>
 
-  
   <g transform="translate(36, 70)">
     <polygon points="45,0 0,95 22,95 45,45 68,95 90,95" fill="#7D39EB" />
     <polygon points="45,60 28,95 62,95" fill="#FFFFFF" />
@@ -26,23 +23,19 @@
     <polygon points="103,36 122,36 106,71 87,71" fill="#C6FF33" />
   </g>
 
-  
   <g transform="translate(230, 82)">
-    <text x="0" y="0" fill="#C6FF33" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="13" letter-spacing="1.5">&gt;_ HOLA, SOY</text>
-    <text x="0" y="36" fill="#FFFFFF" font-family="&#39;Space Grotesk&#39;, system-ui, -apple-system, sans-serif" font-size="34" font-weight="700">Armando Uriel Díaz</text>
-    <text x="0" y="64" fill="#A1A1AA" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="14">Ingeniería en Sistemas Computacionales // Full-Stack &amp; Linux</text>
-    <text x="0" y="90" fill="#D4D4D8" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="12.5">Enfoque: Desarrollo Web, Arquitecturas Escalables y Diseño UI/UX.</text>
+    <text x="0" y="0" fill="#C6FF33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.5">&gt;_ HOLA, SOY</text>
+    <text x="0" y="36" fill="#FFFFFF" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="34" font-weight="700">Armando Uriel Díaz</text>
+    <text x="0" y="64" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">Ingeniería en Sistemas Computacionales // Full-Stack &amp; Linux</text>
+    <text x="0" y="90" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">Enfoque: Desarrollo Web, Arquitecturas Escalables y Diseño UI/UX.</text>
   </g>
 
-  
   <line x1="36" y1="204" x2="864" y2="204" stroke="#27272A" stroke-width="1" />
 
-  
-  <text x="36" y="234" fill="#FFFFFF" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="15" font-weight="700" letter-spacing="1">STACK TECNOLÓGICO</text>
+  <text x="36" y="234" fill="#FFFFFF" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15" font-weight="700" letter-spacing="1">STACK TECNOLÓGICO</text>
   <line x1="36" y1="242" x2="110" y2="242" stroke="#C6FF33" stroke-width="2" />
 
-  
-  <g transform="translate(36, 258)" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="12" font-weight="600">
+  <g transform="translate(36, 258)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
     <rect x="0" y="0" width="124" height="32" rx="6" fill="#09090B" stroke="#C6FF33" stroke-width="1.2" />
     <text x="62" y="20" text-anchor="middle" fill="#C6FF33">JavaScript</text>
 
@@ -65,21 +58,19 @@
     <text x="774" y="20" text-anchor="middle" fill="#C6FF33">Linux / Git</text>
   </g>
 
-  
   <line x1="36" y1="316" x2="864" y2="316" stroke="#27272A" stroke-width="1" />
 
-  
-  <text x="36" y="346" fill="#FFFFFF" font-family="&#39;Space Grotesk&#39;, sans-serif" font-size="15" font-weight="700" letter-spacing="1">CONECTA CONMIGO</text>
+  <text x="36" y="346" fill="#FFFFFF" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15" font-weight="700" letter-spacing="1">CONECTA CONMIGO</text>
   <line x1="36" y1="354" x2="110" y2="354" stroke="#7D39EB" stroke-width="2" />
 
-  <g transform="translate(36, 370)" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="12">
+  <g transform="translate(36, 370)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
     <rect x="0" y="0" width="265" height="38" rx="6" fill="#7D39EB" />
-    <text x="132.5" y="23" text-anchor="middle" fill="#FFFFFF" font-weight="700">LINKEDIN // /in/tu-usuario</text>
+    <text x="132.5" y="23" text-anchor="middle" fill="#FFFFFF" font-weight="700">LINKEDIN // armando-u-diaz</text>
 
     <rect x="281" y="0" width="265" height="38" rx="6" fill="#09090B" stroke="#C6FF33" stroke-width="1.2" />
-    <text x="413.5" y="23" text-anchor="middle" fill="#C6FF33" font-weight="600">PORTAFOLIO // tu-web.dev</text>
+    <text x="413.5" y="23" text-anchor="middle" fill="#C6FF33" font-weight="600">GITHUB // @Armando-U-Diaz</text>
 
     <rect x="562" y="0" width="266" height="38" rx="6" fill="#09090B" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.2" />
-    <text x="695" y="23" text-anchor="middle" fill="#FFFFFF">EMAIL // contacto@dominio.com</text>
+    <text x="695" y="23" text-anchor="middle" fill="#FFFFFF">diaz.armando.u@gmail.com</text>
   </g>
 </svg>
