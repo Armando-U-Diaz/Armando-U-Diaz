@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./perfil.svg" alt="Perfil de Armando Uriel Díaz" width="100%" />
+  <img src="./banner.svg" alt="Perfil de Armando Uriel Díaz" width="100%" />
 </p>
 
 <p align="center">
