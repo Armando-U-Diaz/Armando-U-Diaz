@@ -2,7 +2,7 @@
   <img src="./banner.jpeg" alt="Banner de perfil" width="100%" />
 </p>
 
-<h1 align="center">Hola, soy <TU_NOMBRE> 👋</h1>
+<h1 align="center">Hola, soy Armando Uriel Díaz</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=C6FF33&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%2F%2F+Software+Engineer;Creative+Coding+%26+Open+Source;Construyendo+productos+digitales" alt="Typing SVG" />
